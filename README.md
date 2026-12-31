@@ -1,6 +1,6 @@
 # Hey, I'm Kartik 👋
 
-### Java & Spring Boot Developer | Backend Development
+### Java & Spring Boot Developer | Backend Development & Full-Stack Development
 
 Computer Science graduate focused on building backend systems and full-stack applications using Java and Spring Boot.
 
